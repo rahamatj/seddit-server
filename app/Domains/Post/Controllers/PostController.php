@@ -11,10 +11,9 @@ use App\Http\Controllers\Controller;
 
 class PostController extends Controller
 {
-    public function getAllPosts(
+    public function index(
         GetAllPostsAction $action
-    )
-    {
+    ) {
         return $action->execute();
     }
 

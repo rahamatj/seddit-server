@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/hello', function () {
-    return "Hello World";
+    return "Hello Mama";
 });
 
 //Route::get('/admin', function (Request $request) {

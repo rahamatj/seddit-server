@@ -3,7 +3,9 @@
 namespace App\Providers;
 
 use App\Domains\Post\Repositories\Contracts\PostRepositoryInterface;
-use App\Domains\Post\Repositories\PostRepository;
+use App\Domains\Post\Repositories\PostRepositoryMVC;
+use App\Domains\Post\Repositories\PostRepositoryAPI;
+
 use Illuminate\Support\ServiceProvider;
 
 class RepositoryServiceProvider extends ServiceProvider
@@ -15,7 +17,7 @@ class RepositoryServiceProvider extends ServiceProvider
     {
         $this->app->bind(
             PostRepositoryInterface::class,
-            PostRepository::class
+            PostRepositoryMVC::class
         );
     }
 

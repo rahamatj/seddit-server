@@ -8,7 +8,8 @@ class PostService
 {
     public function __construct(
         protected PostRepositoryInterface $postRepository
-    ) {}
+    ) {
+    }
 
     public function getAllPosts()
     {
